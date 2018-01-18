@@ -54,3 +54,7 @@ https://askubuntu.com/questions/967847/ubuntu-17-10-gdm-auto-login-not-working
 `AutomaticLoginEnable=true`
 
 `AutomaticLogin=erasme`
+
+### Problème avec le login-automatique et le keyring
+
+Par sécurité, ubuntu demande un mot de passe pour certaines application lorsque le login est automatique. Pour régler le problème, lancez l'application "Passwords and Keys", faites un clique-droit sur le keyring "login", et changez le password mettre un password vide.
