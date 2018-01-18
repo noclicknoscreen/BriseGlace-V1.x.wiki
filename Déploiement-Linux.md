@@ -68,5 +68,7 @@ Par sécurité, ubuntu demande un mot de passe pour certaines application lorsqu
 
 ### Penser à enlever le mode veille !
 sudo nano /etc/lightdm/lightdm.conf
+
 Edit [Seat Defaults] part: 
+
 xserver-command=X -s 0 dpms
