@@ -17,12 +17,13 @@ Package requis :
 * Git
 * ssh (si non installé ou pas à jour)
 
-`sudo apt-get install nodejs npm chromium-browser unclutter git ssh`
+`sudo apt-get install nodejs npm chromium-browser unclutter git ssh sox`
 
 ### Packages Node requis pour le serveur google speech
 * sox (lib d'enregistrement audio : https://doc.ubuntu-fr.org/sox)
 
 `npm install --save sox`
+
 
 * grpc (https://github.com/grpc/grpc/blob/master/INSTALL.md)
 
