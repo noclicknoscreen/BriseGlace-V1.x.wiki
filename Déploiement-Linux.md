@@ -1,3 +1,9 @@
+### Procédure d'installation git
+
+https://help.github.com/articles/set-up-git/
+
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+
 ### Installation des packages Ubuntu requis pour le serveur
 
 * Penser à update la liste des serveurs avant installation : `sudo apt-get update`
